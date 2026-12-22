@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bv134xm6a1sf0"]
+
+[ext_resource type="Script" uid="uid://bao6oivm544k4" path="res://scenes/tabletop_game.gd" id="1_41845"]
+
+[node name="TabletopGame" type="Node2D" unique_id=1882737844]
+script = ExtResource("1_41845")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=754608960]
+layer = -1
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=103846257]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control" unique_id=2122961454]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.27118152, 0.38964778, 0.34013116, 1)

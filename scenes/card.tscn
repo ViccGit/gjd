@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://61da51q8o7qc"]
+
+[ext_resource type="Script" uid="uid://38toycrsn1nx" path="res://scenes/card.gd" id="1_d81rb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_up0cc"]
+bg_color = Color(0.873994, 0.8173487, 0.8723823, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_up0cc"]
+font_color = Color(0.14509805, 0.02745098, 0.21960784, 1)
+
+[node name="Card" type="Control" unique_id=1012062676]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -638.5
+offset_top = -411.5
+offset_right = -513.5
+offset_bottom = -236.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d81rb")
+
+[node name="PanelContainer2" type="Panel" parent="." unique_id=1217919619]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_up0cc")
+
+[node name="NumberLabel" type="Label" parent="PanelContainer2" unique_id=1066446132]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 5.0
+offset_right = 15.0
+offset_bottom = 23.0
+offset_transform_position = Vector2(5, -80)
+text = "1"
+label_settings = SubResource("LabelSettings_up0cc")
+
+[node name="SuitLabel" type="Label" parent="PanelContainer2" unique_id=1640518218]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 5.0
+offset_top = 15.0
+offset_right = 16.0
+offset_bottom = 38.0
+offset_transform_position = Vector2(5, -80)
+text = "♠"
+label_settings = SubResource("LabelSettings_up0cc")
